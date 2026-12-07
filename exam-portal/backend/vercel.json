@@ -1,11 +1,11 @@
 {
   "services": {
     "frontend": {
-      "root": "exam-portal/frontend/",
+      "root": "frontend/",
       "framework": "nextjs"
     },
     "backend": {
-      "root": "exam-portal/backend/",
+      "root": "backend/",
       "framework": "express"
     }
   },
